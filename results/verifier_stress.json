@@ -1,0 +1,105 @@
+{
+  "correct_designs": 34,
+  "false_alarms": 0,
+  "mutants": 285,
+  "caught_full_verifier": 269,
+  "caught_ranges_only": 26,
+  "per_mutation": {
+    "cp in kJ/kg-K used as J/kg-K": {
+      "n": 26,
+      "full": 26,
+      "ranges": 26,
+      "kind": "exchanger"
+    },
+    "degF inlet left unconverted": {
+      "n": 26,
+      "full": 26,
+      "ranges": 0,
+      "kind": "exchanger"
+    },
+    "outlet reported in K, labelled degC": {
+      "n": 26,
+      "full": 26,
+      "ranges": 0,
+      "kind": "exchanger"
+    },
+    "hot/cold outlet temperatures swapped": {
+      "n": 26,
+      "full": 26,
+      "ranges": 0,
+      "kind": "exchanger"
+    },
+    "duty arithmetic slip (+10 %)": {
+      "n": 26,
+      "full": 26,
+      "ranges": 0,
+      "kind": "exchanger"
+    },
+    "cold outlet from hot-stream cp": {
+      "n": 24,
+      "full": 24,
+      "ranges": 0,
+      "kind": "exchanger"
+    },
+    "arithmetic-mean dT instead of LMTD": {
+      "n": 26,
+      "full": 14,
+      "ranges": 0,
+      "kind": "exchanger"
+    },
+    "area in ft2 reported as m2": {
+      "n": 26,
+      "full": 26,
+      "ranges": 0,
+      "kind": "exchanger"
+    },
+    "U in Btu/h-ft2-F used as SI": {
+      "n": 26,
+      "full": 26,
+      "ranges": 0,
+      "kind": "exchanger"
+    },
+    "1-2 shell sized without F correction": {
+      "n": 9,
+      "full": 7,
+      "ranges": 0,
+      "kind": "exchanger"
+    },
+    "Fanning f used in Darcy-Weisbach": {
+      "n": 8,
+      "full": 8,
+      "ranges": 0,
+      "kind": "pipe"
+    },
+    "diameter in mm in Reynolds number": {
+      "n": 8,
+      "full": 8,
+      "ranges": 0,
+      "kind": "pipe"
+    },
+    "dynamic head without the 1/2": {
+      "n": 8,
+      "full": 8,
+      "ranges": 0,
+      "kind": "pipe"
+    },
+    "fitting losses dropped": {
+      "n": 6,
+      "full": 6,
+      "ranges": 0,
+      "kind": "pipe"
+    },
+    "laminar 64/Re used in turbulent flow": {
+      "n": 7,
+      "full": 7,
+      "ranges": 0,
+      "kind": "pipe"
+    },
+    "roughness ignored (smooth pipe)": {
+      "n": 7,
+      "full": 5,
+      "ranges": 0,
+      "kind": "pipe"
+    }
+  }
+}
