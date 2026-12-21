@@ -65,8 +65,10 @@ every injected mistake that would have mattered.
 
 ### 2. Agent evals
 
-<!-- AGENT_RESULTS -->
-Agent results are produced by `evals/run_eval.py` and written to `results/<run>/summary.md`.
+`evals/run_eval.py` runs every case in three modes (no tools, tools, tools + verifier gate) and writes
+per-case transcripts and a summary table (accuracy, confidently-wrong rate, impossible specs caught, verifier
+bounces, tool calls, tokens and cost) to `results/<run>/`. LLM runs have not been published yet; numbers
+will be added here only from real runs.
 
 ## Quick start
 
